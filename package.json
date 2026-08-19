@@ -1,0 +1,29 @@
+{
+  "name": "parcelly-api",
+  "version": "1.4.2",
+  "private": true,
+  "description": "Parcelly order + shipment tracking API (AppVA demo target — intentionally outdated dependencies)",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "axios": "0.21.0",
+    "express": "4.17.1",
+    "handlebars": "4.7.6",
+    "js-yaml": "3.13.0",
+    "jsonwebtoken": "8.5.1",
+    "lodash": "4.17.15",
+    "minimatch": "3.0.4",
+    "minimist": "1.2.0",
+    "moment": "2.29.1",
+    "node-fetch": "2.6.0",
+    "semver": "7.3.4",
+    "tar": "6.1.0",
+    "ws": "7.4.0"
+  }
+}

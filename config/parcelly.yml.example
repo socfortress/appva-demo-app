@@ -1,0 +1,11 @@
+# Parcelly API configuration (demo)
+# Copy to config/parcelly.yml and edit. Nothing here is secret — it's a demo.
+
+port: 3000
+workerUrl: http://127.0.0.1:8000
+
+defaults:
+  currency: USD
+  carrier: parcelly-ground
+  retries: 3
+  webhookTimeoutMs: 5000

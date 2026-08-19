@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.log
+.DS_Store
+
+# Do NOT ignore the lock file — Syft needs it to resolve exact npm versions.
+!package-lock.json
